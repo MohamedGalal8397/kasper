@@ -1,0 +1,76 @@
+html {
+  scroll-behavior: smooth;
+}
+
+/* Variables */
+:root {
+    
+    
+}
+
+
+/* Reset default styles */
+*{
+    margin: 0;
+    padding: 0;
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box;
+}
+
+.body{
+
+    font-family: 'Work Sans', sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    color: #333;
+    
+  
+}
+
+.container{
+    /* for mobile devices */
+   padding-left: 15px;
+   padding-right: 15px;
+
+   margin-left: auto;
+   margin-right: auto;
+
+   width: 100%;
+
+}
+
+/* Mobile Large */
+@media (min-width: 576px) {
+    .container {
+        width: 430px;
+    }
+}
+
+/* Tablet */
+@media (min-width: 768px) {
+    .container {
+        width: 580px;
+    }
+}
+
+/* Laptop / Medium */
+@media (min-width: 992px) {
+    .container {
+        width: 760px;
+    }
+}
+
+/* Desktop Large */
+@media (min-width: 1200px) {
+    .container {
+        width: 920px;
+    }
+}
+
+/* Large Screens / TV */
+@media (min-width: 1400px) {
+    .container {
+        width: 1050px;
+    }
+}
