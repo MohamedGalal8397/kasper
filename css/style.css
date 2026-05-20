@@ -347,4 +347,155 @@ html {
     border: none;
 }
 
+/* ---------------------------------------------------------------- */
+
+.service   {
+    
+    margin: 40px 0px;
+}
+
+.service .container  {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+    gap: 40px;
+}
+
+.service .container .title {
+
+    margin-top: 40px;
+
+    width: 60%;
+
+}
+
+.service .container .title h3{
+
+    position: relative;
+
+    font-size: 45px;
+    font-weight: 100;
+    transform: scale(1.5 ,1.5);
+
+    
+
+    padding-bottom: 10px ;
+
+    width: fit-content;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+
+    display: block;
+    margin-bottom: 40px;
+
+}
+
+.service .container .title h3::before{
+
+    content: "";
+
+    position: absolute;
+    bottom: 0px;
+    left: 50%;
+    transform: translatex(-50%);
+
+    display: inline-block;
+    
+    background-color: rgb(0, 0, 0);
+
+    height: 1px;
+
+    width: 70%;
+    
+
+}
+
+.service .container .title h3::after{
+
+    content: "";
+
+    position: absolute;
+    bottom: -5px;
+    left: calc(50% - 5px);
+    
+    background-color: rgb(255, 255, 255);
+
+    height: 10px;
+    width: 10px;
+    border-radius: 50%;
+    border: 1px solid black;
+
+}
+
+
+.service .container .title p{
+
+
+    margin: 50px 0px;
+    font-size: 14px;
+    transform: scale(1.5, 1.5);
+    width:80%;
+    display: flex;
+    justify-content: center;
+
+    text-align: center;
+}
+
+
+.service .container .serv ul{
+
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    list-style: none;
+
+    gap: 60px;
+    width: 100%;
+
+    margin: 20px 10px;
+}
+.service .container .serv ul li{
+
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+
+    flex-direction: column;
+
+    gap: 40px;
+
+}
+.service .container .serv ul h3{
+
+    font-size: 26px;
+
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.service .container .serv ul h3 i{
+
+    font-size: 37px;
+    margin-right: 30px;
+}
+
+.service .container .serv ul p{
+
+    padding-left: 10px;
+}
+
+
+
+
+
+
+
+
+
+
 
