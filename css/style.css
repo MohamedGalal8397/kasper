@@ -489,6 +489,78 @@ html {
     padding-left: 10px;
 }
 
+/* ------------------------------------------------------------------------- */
+
+
+.design{
+    width: 100%;
+    background-image: url("../images/background-image.jpg");
+
+    position: relative;
+    overflow: hidden;
+
+    height: 500px;
+}
+
+.design .overlay{
+    position: absolute;
+    top: 50%;
+    right: 0px;
+    transform: translateY(-50%);
+
+    width: 50%;
+    background-color: #28c6f156;
+    padding: 20px;
+
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+   
+
+}
+
+.design .overlay h3{
+
+    margin-bottom: 20px;
+    font-size: 26px;
+    color: white;
+
+    font-weight: 200;
+    
+}
+
+.design .overlay ul{
+
+    list-style: none;
+    font-size: 20px;
+    color: white;
+
+    font-weight: 100;
+}
+
+.design .overlay ul i{
+    margin-right: 25px;
+    padding-bottom: 15px;
+}
+
+.design img{
+
+    position: absolute;
+    width: 15%;
+    height: auto;
+
+    bottom: -60px;
+    left: 15%;
+
+    
+    
+
+}
+
+
+
+
+
+
 
 
 
