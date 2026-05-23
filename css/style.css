@@ -1338,7 +1338,8 @@ html {
     transform: translate(-50%, -50%);
 
     background-color: black;
-    padding: 0PX 20px;
+    padding:  20px;
+    border-radius: 10px;
 
     display: flex;
     flex-direction: column;
