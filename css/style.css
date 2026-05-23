@@ -5,6 +5,13 @@ html {
 /* Variables */
 :root {
     --primary-color:#00c7fc;
+
+    --main-percentage: 90%;
+    --main-percentage-text: "90%";
+    --html-percentage: 70%;
+    --html-percentage-text: "70%";
+    --js-percnetage:60%;
+    --js-percnetage-text:"60%";
 }
 
 
@@ -129,6 +136,8 @@ html {
 
     position: relative;
     z-index: 2;
+
+    
 }
 
 .header .container .links nav ul li a:hover{
@@ -193,6 +202,7 @@ html {
     height: 100%;
     width: 100%;
     z-index: -1000;
+    
 
     /* visibility: hidden; */
 }
@@ -284,7 +294,7 @@ html {
     top:60%;
     transform: translateY(-50%);
 
-    width: 100vw;
+    width: 100%;
     display: flex;
     justify-content:  space-between ;
     align-items: center;
@@ -550,11 +560,820 @@ html {
 
     bottom: -60px;
     left: 15%;
+}
+
+
+/* ---------------------------------------------------------------------- */
+
+.portofolio{
+    
+    position: relative;
+    width: 100%;
+    margin: 60px 0px;
+}
+
+.portofolio .title {
+
+    width: 100%;
+    position: relative;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+}
+
+.portofolio  .title h3{
 
     
+
+    font-size: 40px;
+    font-weight: 100;
+    transform: scale(1.5 ,1.5);
+    
+
+    padding-bottom: 10px ;
+    margin-bottom: 40px;
+
+}
+
+.portofolio  .title h3::before{
+
+    content: "";
+
+    position: absolute;
+    bottom: 0px;
+    left: 50%;
+    transform: translatex(-50%);
+
+    display: inline-block;
+    
+    background-color: rgb(0, 0, 0);
+
+    height: 1px;
+
+    width: 70%;
     
 
 }
+
+.portofolio  .title h3::after{
+
+    content: "";
+
+    position: absolute;
+    bottom: -5px;
+    left: calc(50% - 5px);
+    
+    background-color: rgb(255, 255, 255);
+
+    height: 10px;
+    width: 10px;
+    border-radius: 50%;
+    border: 1px solid black;
+
+}
+
+
+.portofolio  .title p{
+
+    
+    margin: 10px 0px;
+    font-size: 14px;
+    transform: scale(1.5, 1.5);
+    width:30%;
+
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+
+.portofolio .filters {
+
+    margin-top: 60px;
+    margin-bottom: 60px;
+
+    width: 70%;
+    margin-left: auto ;
+    margin-right: auto;
+    text-align: center;
+
+    
+
+}
+
+
+.portofolio .filters  ul{
+
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    
+
+}
+
+.portofolio .filters  ul li {
+
+    width: fit-content;
+    padding:10px;
+    
+    font-size: 20px;
+    color: black;
+
+}
+
+.portofolio .filters  ul .active {
+
+    background-color: var(--primary-color);
+    color: white;
+
+}
+
+
+.portofolio .imgs{
+
+    margin-bottom: 60px;
+    
+}
+
+.portofolio .imgs ul{
+
+    display: grid;
+    grid-template-columns: repeat(4 , 1fr);
+    grid-template-rows: repeat(2 , 1fr);
+
+    list-style: none;
+}
+
+.portofolio .imgs ul li {
+
+    position: relative;
+    overflow: hidden;
+
+}
+
+.portofolio .imgs ul li img {
+
+    width: 100%;
+    height: 300px;
+
+    object-fit: cover;
+    transition: 0.5s ease;
+
+    
+
+}
+
+.portofolio .imgs ul li:hover img {
+
+    transform: scale(1.1) rotate(4deg);
+
+}
+
+.portofolio .imgs ul li .box{
+
+    position: absolute;
+    width: 100%;
+    
+    background-color: white;
+    bottom: 0px;
+
+    padding: 10px;   
+
+    transform: translateY(100%);
+    transition: 0.5s ease;
+    
+    
+}
+
+.portofolio .imgs ul li:hover .box {
+
+    transform: translateY(0);
+
+}
+
+.portofolio .imgs ul li .box h3{
+
+        font-size: 25px;
+        font-weight: 100;
+}
+
+.portofolio .imgs ul li .box p{
+
+        font-size: 19px;
+        font-weight: 100;
+        color: var(--primary-color);
+        
+}
+
+.portofolio .more{
+    
+    width: fit-content;
+    background-color: var(--primary-color);
+
+    padding: 10px 40px;
+    text-align: center;
+
+    margin-left: auto;
+    margin-right: auto;
+
+    font-size: 25px;
+    color: white;
+    border-radius: 5px;
+
+     cursor: pointer;
+} 
+
+
+
+/* ------------------------------------------------------------------------------------ */
+
+
+.vid {
+    position: relative;
+    margin-top: 60px;
+    margin-bottom: 80px ;
+    height: 800px;
+}
+
+.vid video {
+
+    position: absolute;
+    width: 100%;
+    max-height: auto;
+    
+
+    opacity: 0.7;
+}
+
+.vid .overlay{
+
+    position: relative;
+
+    top: 50%;
+    margin-left: auto;
+    margin-right: auto;
+
+    text-align: center;
+    background-color: #61deffd6;
+
+    padding: 50px 0px;
+
+ 
+} 
+
+.vid .overlay .text {
+
+    color: white;
+    font-weight: 100;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column ;
+    gap: 30px;
+}
+
+.vid .overlay .text h3{
+    font-size: 36px;
+    
+}
+
+.vid .overlay .text p{
+    font-size: 25px;
+    
+}
+
+.vid .overlay .text button{
+    font-size: 18px;
+    padding: 10px;
+    background-color: black;
+    color: white;
+    border-radius: 6px;
+    
+}
+
+/* -------------------------------------------------------------------------------- */
+
+.about{
+    position: relative;
+    padding-top: 60px;
+}
+.about > .title {
+
+    width: 100%;
+    position: relative;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+    margin-bottom: 100px;
+}
+
+.about > .title h3 {
+
+    
+    font-size: 40px;
+    font-weight: 100;
+    transform: scale(1.5 ,1.5);
+    
+
+    padding-bottom: 10px ;
+    margin-bottom: 40px;
+
+}
+
+.about > .title h3::before {
+
+     content: "";
+
+    position: absolute;
+    bottom: 0px;
+    left: 50%;
+    transform: translatex(-50%);
+
+    display: inline-block;
+    
+    background-color: rgb(0, 0, 0);
+
+    height: 1px;
+
+    width: 70%;
+
+}
+
+.about > .title h3::after {
+
+    content: "";
+
+    position: absolute;
+    bottom: -5px;
+    left: calc(50% - 5px);
+    
+    background-color: rgb(255, 255, 255);
+
+    height: 10px;
+    width: 10px;
+    border-radius: 50%;
+    border: 1px solid black;
+
+}
+
+.about > .title p {
+
+    margin: 10px 0px;
+    font-size: 14px;
+    transform: scale(1.5, 1.5);
+    width:30%;
+
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+
+.about .image{
+
+    position: relative;
+
+
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+
+    text-align: center;
+
+    padding-right: 40px;
+
+    z-index: 2;
+}
+
+.about .stats{
+
+     position: relative;
+     margin-top: -120px;
+     background-image: url(../images/about/stats-background.jpg);
+     background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+
+    padding: 60px 0px;
+
+    z-index: 3;
+
+}
+
+.about .stats .boxes{
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    flex-direction: row;
+
+    background-color: #00c7fcbd;
+    border-radius: 5px;
+
+    min-height: 100px;
+
+    padding: 30px 0px;
+}
+
+.about .stats .boxes .box ul{
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+
+    padding: 20px;
+
+    list-style: none;
+}
+
+.about .stats .boxes .box li{
+
+    position: relative;
+    font-size: 25px;
+    color: white;
+    
+}
+
+.about .stats .boxes .box li i{
+
+    position: relative;
+    font-size: 26px;
+    z-index: 1;
+
+    margin-bottom: 20px;
+
+    
+}
+
+.about .stats .boxes .box li i::after{
+
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    width: 70px;
+    height: 70px;
+
+    background-color: black;
+    border-radius: 50%;
+    z-index: -1;
+    
+}
+
+
+.about .ourskills {
+
+    margin: 60px 0px;
+}
+
+.about .ourskills .container {
+
+    position: relative;
+
+    display: grid;
+    grid-template-columns: 5fr 4fr;
+    gap: 50px;
+    
+}
+
+.about .ourskills .container .testimonials .title {
+
+    text-align: center;
+
+}
+
+.about .ourskills .container .testimonials .title h3 {
+
+    font-size: 30px;
+    font-weight: 100;
+    margin-bottom: 30px;
+  
+
+}
+
+
+.about .ourskills .container .testimonials .title p {
+
+    font-size: 20px;
+    font-weight: 100;
+    margin-bottom: 10px;
+
+    color: #333;
+
+}
+
+.about .ourskills .container .testimonials .comments {
+    position: relative;
+
+    display: flex;
+    justify-content: flex-start;
+    align-items:flex-start ;
+
+    flex-direction: column;
+
+    margin-top: 100px;
+
+}
+
+.about .ourskills .container .testimonials .comments .comment {
+
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+
+    gap: 10px;
+   
+    margin-bottom: 80px;
+}
+
+.about .ourskills .container .testimonials .comments .comment img {
+
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    
+
+}
+
+.about .ourskills .container .testimonials .comments .comment .box {
+
+    margin-top: 10px;
+    margin-left: -150px;
+    font-weight: 100;
+
+    position: relative;
+
+}
+
+.about .ourskills .container .testimonials .comments .comment .box::after {
+
+    content: "";
+
+    position: absolute;
+    width: 100%;
+    height: 1px;
+
+    bottom: -15px;
+
+    background-color: #33333354;
+
+
+}
+
+.about .ourskills .container .testimonials .comments .comment .box h3 {
+
+    position: absolute;
+    bottom: 0px;
+    right: 0px;
+    color: gray;
+    font-weight: 100;
+
+}
+
+.about .ourskills .container .testimonials .comments .comment .box p {
+
+    font-size: 20px;
+
+}
+
+.about .ourskills .container .testimonials .comments .bullets{
+
+   
+    position: absolute;
+
+    color: white;
+
+    bottom: 0px;
+    left: 50% ;
+    transform: translateX(-50%);
+
+}
+
+.about .ourskills .container .testimonials .comments .bullets ul{
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    flex-direction: row;
+
+    gap: 5px;
+
+    list-style: none;
+}
+
+.about .ourskills .container .testimonials .comments .bullets ul li{
+
+    width:15px;
+    height: 15px;
+    border: 1px solid rgb(0, 0, 0);
+    border-radius: 50%;
+}
+
+.about .ourskills .container .testimonials .comments .bullets ul li:nth-child(2){
+
+    background-color: #00c7fc;
+    border: none;
+}
+
+
+
+.about .ourskills .container .skills {
+
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+
+    gap: 40px;
+    
+}
+
+.about .ourskills .container .skills .title {
+    text-align: center;
+}
+
+.about .ourskills .container .skills .title h3 {
+
+    font-size: 30px;
+    font-weight: 100;
+    margin-bottom: 30px;
+}
+
+.about .ourskills .container .skills .title p {
+
+     font-size: 20px;
+    font-weight: 100;
+    margin-bottom: 10px;
+
+    color: #333;
+
+}
+
+.about .ourskills .container .skills .skill {
+
+    font-size: 20px;
+    display: flex;
+    flex-direction: column;
+
+    position: relative;
+    width: 100%;
+
+    margin-bottom: 10px;
+
+}
+
+.about .ourskills .container .skills .skill h3 {
+
+    display: block ;
+}
+
+.about .ourskills .container .skills .skill > span {
+
+    position: relative;
+    bottom: 0px;
+    width: 100%;
+    height: 30px;
+
+    margin-top: 20px;
+
+    background-color: #dedadc;
+
+}
+
+
+.about .ourskills .container .skills .skill > span > span {
+
+    position: absolute;
+    
+    width: var(--main-percentage);
+    height: 30px;
+    background-color: #19c8fa;
+
+}
+
+.about .ourskills .container .skills .skill > span > span::after {
+
+    content: var(--main-percentage-text);
+    position: absolute;
+    top: -40px;
+    right: -24px;
+
+    height: 20px;
+    width: fit-content;
+    min-width: 20px;
+    padding: 5px;
+    border-radius: 5px;
+
+    background-color: black;
+    color: white;
+
+}
+
+.about .ourskills .container .skills .skill > span > .html::after {
+
+    content: var(--html-percentage-text);
+
+
+}
+
+.about .ourskills .container .skills .skill > span > .js::after {
+
+    content: var(--js-percnetage-text)
+
+
+}
+
+.about .ourskills .container .skills .skill > span > span::before {
+
+    content: "";
+    position: absolute;
+    top: -12px;
+    right: -9px;
+    height: 5px;
+    border-style: solid;
+    border-width: 10px;
+    border-color: rgb(0, 0, 0) transparent transparent transparent;
+    
+
+}
+
+
+.about .ourskills .container .skills .skill > span > .html {
+
+    width: var(--html-percentage);
+    
+}
+.about .ourskills .container .skills .skill > span > .js {
+
+   width: var(--js-percnetage);
+}
+
+
+.about .end-about {
+    margin: 60px 0px;
+    background-image: url("../images/about/end-about.jpg");
+
+    position: relative;
+    min-height: 300px;
+
+}
+
+.about  .end-about .box {
+
+    position: absolute;
+    top: 50%;
+    left:50%;
+    transform: translate(-50%, -50%);
+
+    background-color: black;
+    padding: 0PX 20px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.about  .end-about .box q {
+
+    font-size: 25px;
+    color: whitesmoke;
+    margin-bottom: 10px
+
+}
+
+.about  .end-about .box h3 {
+
+    font-size: 20px;
+    font-weight: 100;
+    color: whitesmoke;
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
